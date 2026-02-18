@@ -1,0 +1,1 @@
+[CSE499B Interpretable Multimodal Fusion Network for Dermatology–Phytochemical Prediction Group 05 Emon Hossen Faheem Hasnat Kazi Tanora Akther.pptx](https://github.com/user-attachments/files/25377956/CSE499B.Interpretable.Multimodal.Fusion.Network.for.Dermatology.Phytochemical.Prediction.Group.05.Emon.Hossen.Faheem.Hasnat.Kazi.Tanora.Akther.pptx)
