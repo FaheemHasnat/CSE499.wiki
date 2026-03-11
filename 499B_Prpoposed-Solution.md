@@ -1,0 +1,1 @@
+[Proposed Solution_Interpretable Multimodal Fusion Network for Dermatology–Phytochemical Prediction.pdf](https://github.com/user-attachments/files/25889562/Proposed.Solution_Interpretable.Multimodal.Fusion.Network.for.Dermatology.Phytochemical.Prediction.pdf)
